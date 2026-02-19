@@ -1,0 +1,335 @@
+/* ============================================
+   CONTACT PAGE - MODERN DESIGN
+   ============================================ */
+
+.contact {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ============ CONTAINER ============ */
+.contact-wrapper {
+  background: white;
+  border-radius: 20px;
+  padding: 60px 40px;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+  animation: slideInUp 0.8s ease-out;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #667eea, #764ba2, #f093fb);
+  animation: slideBg 3s infinite;
+}
+
+/* ============ HEADER SECTION ============ */
+.contact h1 {
+  font-size: 3.5rem;
+  color: #667eea;
+  text-align: center;
+  margin: 0 0 30px 0;
+  font-weight: 800;
+  letter-spacing: 2px;
+  animation: fadeInDown 0.6s ease-out;
+}
+
+.contact h1::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+/* ============ DESCRIPTION TEXT ============ */
+.contact > p:nth-of-type(1) {
+  font-size: 1.2rem;
+  color: #555;
+  text-align: center;
+  margin: 30px 0 50px 0;
+  line-height: 1.8;
+  font-weight: 300;
+  animation: fadeIn 0.8s ease-out 0.2s both;
+}
+
+/* ============ CONTACT INFO ============ */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin: 50px 0;
+  animation: fadeIn 0.8s ease-out 0.4s both;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.08) 0%, rgba(118, 75, 162, 0.08) 100%);
+  border-left: 4px solid #667eea;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+  transform: translateX(10px);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.2);
+  border-left-color: #764ba2;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.15) 0%, rgba(118, 75, 162, 0.15) 100%);
+}
+
+.contact-item-icon {
+  font-size: 2rem;
+  min-width: 50px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.contact-item:hover .contact-item-icon {
+  transform: scale(1.2) rotate(5deg);
+}
+
+.contact-item-label {
+  font-weight: 700;
+  color: #667eea;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.contact-item-value {
+  font-size: 1.2rem;
+  color: #333;
+  font-weight: 500;
+  word-break: break-all;
+}
+
+/* ============ FOOTER MESSAGE ============ */
+.contact h4 {
+  font-size: 1.4rem;
+  color: #764ba2;
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 0;
+  font-weight: 600;
+  animation: fadeInUp 0.8s ease-out 0.6s both;
+  text-shadow: 1px 1px 2px rgba(118, 75, 162, 0.1);
+}
+
+/* ============ DECORATIVE ELEMENTS ============ */
+.contact::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(240, 143, 251, 0.08) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.contact-wrapper {
+  position: relative;
+  z-index: 1;
+}
+
+/* ============ ANIMATIONS ============ */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideBg {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* ============ RESPONSIVE DESIGN ============ */
+@media (max-width: 768px) {
+  .contact {
+    padding: 40px 15px;
+  }
+
+  .contact-wrapper {
+    padding: 40px 25px;
+  }
+
+  .contact h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+  }
+
+  .contact > p:nth-of-type(1) {
+    font-size: 1rem;
+    margin: 20px 0 35px 0;
+  }
+
+  .contact-info {
+    gap: 15px;
+    margin: 35px 0;
+  }
+
+  .contact-item {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .contact-item-icon {
+    font-size: 1.8rem;
+    min-width: 40px;
+  }
+
+  .contact-item-label {
+    font-size: 0.85rem;
+  }
+
+  .contact-item-value {
+    font-size: 1rem;
+  }
+
+  .contact h4 {
+    font-size: 1.2rem;
+    margin-top: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact {
+    padding: 30px 10px;
+    justify-content: flex-start;
+    padding-top: 30px;
+  }
+
+  .contact-wrapper {
+    padding: 30px 20px;
+    max-width: 100%;
+  }
+
+  .contact h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+
+  .contact h1::after {
+    width: 60px;
+  }
+
+  .contact > p:nth-of-type(1) {
+    font-size: 0.95rem;
+    margin: 15px 0 30px 0;
+  }
+
+  .contact-info {
+    gap: 12px;
+    margin: 30px 0;
+  }
+
+  .contact-item {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .contact-item-icon {
+    font-size: 1.5rem;
+  }
+
+  .contact-item-label {
+    font-size: 0.8rem;
+  }
+
+  .contact-item-value {
+    font-size: 0.95rem;
+  }
+
+  .contact h4 {
+    font-size: 1.1rem;
+    margin-top: 25px;
+  }
+
+  .contact-item:hover {
+    transform: translateX(5px);
+  }
+}
+
+/* ============ LINK STYLES (if needed) ============ */
+.contact a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.contact a:hover {
+  color: #764ba2;
+  border-bottom-color: #764ba2;
+}
+
+/* ============ FOCUS STATES (A11Y) ============ */
+.contact a:focus-visible {
+  outline: 3px solid #667eea;
+  outline-offset: 3px;
+  border-radius: 3px;
+}

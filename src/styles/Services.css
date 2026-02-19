@@ -1,0 +1,329 @@
+/* ============================================
+   SERVICES PAGE - PREMIUM DESIGN
+   ============================================ */
+
+.services-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e57c2 100%);
+  padding: 60px 20px;
+}
+
+/* ============ HEADER SECTION ============ */
+.services-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 80px;
+  animation: slideInDown 0.8s ease-out;
+}
+
+.services-header h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  margin: 0 0 20px 0;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+  letter-spacing: 2px;
+  word-spacing: 5px;
+}
+
+.services-header p {
+  font-size: 1.3rem;
+  font-weight: 300;
+  max-width: 600px;
+  margin: 0 auto;
+  opacity: 0.95;
+  line-height: 1.6;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* ============ SERVICES GRID ============ */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+  animation: fadeIn 0.8s ease-out 0.3s both;
+}
+
+/* ============ SERVICE CARD ============ */
+.guy {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: block;
+}
+
+.service-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 40px 30px;
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s ease;
+  z-index: 0;
+}
+
+.guy:hover .service-card::before {
+  left: 100%;
+}
+
+.service-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.guy:hover .service-card {
+  transform: translateY(-15px) scale(1.05);
+  box-shadow: 0 25px 60px rgba(126, 87, 194, 0.4);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 1) 0%, rgba(240, 245, 250, 1) 100%);
+  border-color: #7e57c2;
+}
+
+/* ============ SERVICE ICON ============ */
+.service-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  display: inline-block;
+  transition: all 0.3s ease;
+  animation: bounce 2s infinite;
+}
+
+.guy:hover .service-icon {
+  transform: scale(1.3) rotate(10deg);
+  filter: drop-shadow(0 10px 20px rgba(126, 87, 194, 0.3));
+}
+
+.service-card h3 {
+  font-size: 1.6rem;
+  color: #1e3c72;
+  margin: 20px 0 15px 0;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.guy:hover .service-card h3 {
+  color: #7e57c2;
+}
+
+.service-card p {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.7;
+  margin: 0;
+  transition: all 0.3s ease;
+}
+
+.guy:hover .service-card p {
+  color: #333;
+  font-weight: 500;
+}
+
+/* ============ ANIMATIONS ============ */
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ============ STAGGER ANIMATION ============ */
+.guy:nth-child(1) .service-card {
+  animation: scaleIn 0.6s ease-out 0.1s both;
+}
+
+.guy:nth-child(2) .service-card {
+  animation: scaleIn 0.6s ease-out 0.2s both;
+}
+
+.guy:nth-child(3) .service-card {
+  animation: scaleIn 0.6s ease-out 0.3s both;
+}
+
+.guy:nth-child(4) .service-card {
+  animation: scaleIn 0.6s ease-out 0.4s both;
+}
+
+.guy:nth-child(5) .service-card {
+  animation: scaleIn 0.6s ease-out 0.5s both;
+}
+
+.guy:nth-child(6) .service-card {
+  animation: scaleIn 0.6s ease-out 0.6s both;
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ============ RESPONSIVE DESIGN ============ */
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+  }
+
+  .services-header h1 {
+    font-size: 3rem;
+  }
+
+  .services-header p {
+    font-size: 1.1rem;
+  }
+
+  .service-card {
+    padding: 30px 20px;
+  }
+
+  .service-icon {
+    font-size: 3.5rem;
+  }
+
+  .service-card h3 {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-container {
+    padding: 40px 15px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .services-header {
+    margin-bottom: 50px;
+  }
+
+  .services-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .services-header p {
+    font-size: 1rem;
+  }
+
+  .service-card {
+    padding: 25px 20px;
+  }
+
+  .service-icon {
+    font-size: 3rem;
+  }
+
+  .service-card h3 {
+    font-size: 1.3rem;
+  }
+
+  .service-card p {
+    font-size: 0.95rem;
+  }
+
+  .guy:hover .service-card {
+    transform: translateY(-10px) scale(1.02);
+  }
+}
+
+@media (max-width: 480px) {
+  .services-container {
+    padding: 30px 10px;
+  }
+
+  .services-header h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+
+  .services-header p {
+    font-size: 0.95rem;
+  }
+
+  .services-grid {
+    gap: 20px;
+  }
+
+  .service-card {
+    padding: 20px 15px;
+  }
+
+  .service-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+
+  .service-card h3 {
+    font-size: 1.2rem;
+    margin: 15px 0 12px 0;
+  }
+
+  .service-card p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .guy:hover .service-card {
+    transform: translateY(-8px) scale(1.01);
+    box-shadow: 0 20px 40px rgba(126, 87, 194, 0.3);
+  }
+
+  .guy:hover .service-icon {
+    transform: scale(1.2) rotate(5deg);
+  }
+}
+
+/* ============ FOCUS STATES (A11Y) ============ */
+.guy:focus {
+  outline: none;
+}
+
+.guy:focus-visible .service-card {
+  outline: 3px solid #7e57c2;
+  outline-offset: 3px;
+}

@@ -1,0 +1,98 @@
+{
+  "reservations": [
+    {
+      "id": 1771505093429,
+      "date": 1771505093429,
+      "nomComplet": "Mr John Doé",
+      "numero": "5478374",
+      "numeroCNI": "5667663",
+      "duree": "31",
+      "statut": "En Attente",
+      "chambre": {
+        "id": 1,
+        "type": "Pièce simple",
+        "prix": 50000
+      }
+    },
+    {
+      "id": 1771505153658,
+      "date": 1771505153658,
+      "nomComplet": "Mr John Doé",
+      "numero": "5478374",
+      "numeroCNI": "5667663",
+      "duree": "28",
+      "statut": "En Attente",
+      "chambre": {
+        "id": 2,
+        "type": "Chambre sallon",
+        "prix": 80000
+      }
+    },
+    {
+      "id": 1771505296314,
+      "date": 1771505296314,
+      "nomComplet": "Mr John Doé",
+      "numero": "5478374",
+      "numeroCNI": "5667663",
+      "duree": "30",
+      "statut": "En Attente",
+      "chambre": {
+        "id": 3,
+        "type": "2 Chambres sallon",
+        "prix": 150000
+      }
+    },
+    {
+      "id": 1771505358736,
+      "date": 1771505358736,
+      "nomComplet": "Mr John Doé",
+      "numero": "5478374",
+      "numeroCNI": "5667663",
+      "duree": "27",
+      "statut": "En Attente",
+      "chambre": {
+        "id": 2,
+        "type": "Chambre sallon",
+        "prix": 80000
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "tittle": "Chambres confortables",
+      "description": "Dormez dans le confort avec nos chambres modernes équipées de lits luxueux et salles de bain privées.",
+      "icone": "🛏️"
+    },
+    {
+      "id": "2",
+      "nom": "Restaurant gourmet",
+      "description": "Savourez une cuisine raffinée préparée par nos chefs expérimentés avec des produits de qualité.",
+      "icone": "🍽️"
+    },
+    {
+      "id": "3",
+      "nom": "Centre sportif",
+      "description": "Profitez de nos installations de fitness, piscine et courts de tennis pour rester en forme.",
+      "icone": "⚽"
+    },
+    {
+      "id": "4",
+      "nom": "Spa et wellness",
+      "description": "Détendez-vous avec nos services de massage, sauna et soins du corps pour une relaxation totale.",
+      "icone": "🧘"
+    },
+    {
+      "id": "5",
+      "nom": "Service de conciergerie",
+      "description": "Notre équipe disponible 24/7 pour organiser vos excursions et satisfaire tous vos besoins.",
+      "icone": "🔔"
+    },
+    {
+      "id": "6",
+      "nom": "WiFi gratuit",
+      "description": "Restez connecté partout dans l'hôtel avec notre connexion internet haut débit.",
+      "icone": "📡"
+    }
+  ]
+}
